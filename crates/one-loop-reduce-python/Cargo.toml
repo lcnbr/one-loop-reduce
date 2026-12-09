@@ -13,7 +13,7 @@ name = "oneloopreduce_python"
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-feynkit-py = { git = "https://github.com/alphal00p/gammaloop", branch = "feynkit", default-features = false }
+feynkit-py = { git = "https://github.com/alphal00p/gammaloop", branch = "main", default-features = false }
 one-loop-reduce = { path = "../one-loop-reduce", version = "0.1.0", default-features = false }
 
 # Same crates.io requirement as the library crate -- see the note in the
@@ -39,4 +39,4 @@ pyo3-stub-gen = { version = "0.17", optional = true, default-features = false }
 default = ["native"]
 native = ["feynkit-py/native", "symbolica/integer-gmp", "symbolica/float-mpfr", "symbolica/native_code_generation", "one-loop-reduce/native"]
 wasm = ["feynkit-py/wasm", "symbolica/wasm", "one-loop-reduce/wasm"]
-python_stubgen = ["feynkit-py/python_stubgen", "pyo3-stub-gen", "symbolica/python_stubgen"]
+python_stubgen = ["feynkit-py/python-stubs", "pyo3-stub-gen", "symbolica/python_stubgen"]
