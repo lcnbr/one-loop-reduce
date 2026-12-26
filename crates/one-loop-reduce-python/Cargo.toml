@@ -22,7 +22,7 @@ one-loop-reduce = { path = "../one-loop-reduce", version = "0.1.0", default-feat
 # disjoint global symbol tables.
 #
 # `python_export` (NOT `python_api`) is what gates `symbolica::api::python`.
-symbolica = { version = "3.0.1", default-features = false, features = ["python_export"] }
+symbolica = { version = "3.1.0", default-features = false, features = ["python_export"] }
 
 # Must track the pyo3 that symbolica itself depends on (0.28), otherwise
 # `PythonExpression` here and `PythonExpression` there are different types.
